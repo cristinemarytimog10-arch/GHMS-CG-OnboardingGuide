@@ -1,0 +1,344 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Welcome to Qatar Airways GHMS</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 20px;
+            background-color: #f9f9f9;
+            color: #717074;
+        }
+        header {
+            text-align: center;
+            padding: 20px;
+            background-color: #662046;
+            color: white;
+        }
+        h1, h2 {
+            margin: 10px 0;
+        }
+        #progress {
+            text-align: center;
+            font-size: 18px;
+            margin: 20px 0;
+        }
+        .modules {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+        button {
+            width: 100%;
+            padding: 15px;
+            margin: 10px 0;
+            background-color: #662046;
+            color: white;
+            border: none;
+            font-size: 16px;
+            cursor: pointer;
+            border-radius: 5px;
+            transition: background-color 0.3s;
+        }
+        button:hover {
+            background-color: #4d1735;
+        }
+        .section {
+            display: none;
+            padding: 20px;
+            background-color: white;
+            border: 1px solid #ddd;
+            border-radius: 5px;
+            margin-bottom: 20px;
+        }
+        .section img {
+            max-width: 100%;
+            height: auto;
+            margin: 10px 0;
+        }
+        .completed {
+            background-color: #4d1735 !important;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>WELCOME TO QATAR AIRWAYS GHMS</h1>
+        <h2>Your comprehensive onboarding guide</h2>
+    </header>
+    <div id="progress">Progress: <span id="completed">0</span>/9</div>
+    <div class="modules">
+        <button id="btn-welcome" onclick="toggleSection('welcome')">Welcome to GHMS Family</button>
+        <div id="welcome" class="section">
+            <h3>Dear New Team Member,</h3>
+            <p>Welcome to Qatar Airways Group Health and Medical Services! We are thrilled to have you join our dedicated team of healthcare professionals who are committed to excellence.</p>
+            <p>As part of GHMS, you will play a vital role in ensuring the health and safety of our Qatar Airways family. Your expertise and dedication will contribute to maintaining the highest standards of medical care and occupational health services.</p>
+            <p>This onboarding platform will guide you through everything you need to know about your new role, our organization, and the resources available to support your success.</p>
+            <h3>Getting Started:</h3>
+            <p>Use this interactive guide to explore each section at your own pace. You can track your progress as you complete each module.</p>
+        </div>
+
+        <button id="btn-qatar" onclick="toggleSection('qatar')">About Qatar – Learn about our beautiful country</button>
+        <div id="qatar" class="section">
+            <h3>The State of Qatar</h3>
+            <p>Qatar is a sovereign country located in Western Asia, occupying the small Qatar Peninsula on the northeastern coast of the Arabian Peninsula. Known for its rich culture, modern infrastructure, and commitment to excellence.</p>
+            <img src="https://cdn.britannica.com/80/5780-050-D9E4C879/Qatar-map-boundaries-cities-locator.jpg" alt="Map of Qatar Peninsula"> [[0]](grok://citation?card_id=1abddb&card_type=citation_card&type=render_inline_citation&citation_id=0)
+            <p><strong>Capital:</strong> Doha</p>
+            <img src="https://media.istockphoto.com/id/1174511165/photo/the-illuminated-urban-skyline-of-doha-qatar.jpg?s=612x612&w=0&k=20&c=hiL1qIB17f0QsQnFu8pq1l8yBmhzwTKzo3sKDbyMf6E=" alt="Doha Skyline"> [[1]](grok://citation?card_id=e94acc&card_type=citation_card&type=render_inline_citation&citation_id=1)
+            <p><strong>Population:</strong> Approximately 3 million</p>
+            <p><strong>Official Language:</strong> Arabic</p>
+            <p><strong>Currency:</strong> Qatari Riyal (QAR)</p>
+            <h3>Cultural Heritage</h3>
+            <p>Qatar's rich cultural heritage blends traditional Bedouin values with modern innovation, creating a unique environment for professional growth.</p>
+            <h4>Traditional Values</h4>
+            <ul>
+                <li>Hospitality, respect, and community spirit</li>
+            </ul>
+            <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhE3YfzqglcrOCjGuipWtRgxFhimiLEEEO4Qf7-D-SA7fClUG1j8PuBsIf6NWvar2uwJwcbfm7mDyXXnKU5i5m2-f6EokH4_2jmE0hYdO4YdwbvegVAdTjGaosaAW88Bh4YAb1UTSSqy65-/s1600/images-5.jpeg" alt="Traditional Bedouin Culture in Qatar"> [[4]](grok://citation?card_id=22360e&card_type=citation_card&type=render_inline_citation&citation_id=4)
+            <h4>Modern Excellence</h4>
+            <ul>
+                <li>Innovation and world-class standards</li>
+                <li>Global Connectivity</li>
+                    <ul>
+                        <li>Bridging cultures and connecting the world</li>
+                    </ul>
+            </ul>
+        </div>
+
+        <button id="btn-qatarairways" onclick="toggleSection('qatarairways')">About Qatar Airways – Explore Qatar Airways structure</button>
+        <div id="qatarairways" class="section">
+            <p>About Qatar Airways - Explore Qatar Airways structure. Add important information about Qatar Airways like how many fleets, destinations, employees, and how many employee nationalities, name of GCEO.</p>
+            <p>Qatar Airways operates a fleet of over 260 aircraft and flies to more than 170 destinations worldwide. The airline employs more than 43,000 people from over 150 nationalities. The Group CEO is Engr. Badr Mohammed Al Meer. [[4]](grok://citation?card_id=7633ed&card_type=citation_card&type=render_inline_citation&citation_id=4) [[9]](grok://citation?card_id=52d5ad&card_type=citation_card&type=render_inline_citation&citation_id=9) [[0]](grok://citation?card_id=d4d0e4&card_type=citation_card&type=render_inline_citation&citation_id=0)</p>
+            <img src="https://www.aviationbusinessme.com/wp-content/uploads/cloud/2024/08/08/9054368421_23277ef22b_o-1200x800.jpg" alt="Qatar Airways Airplane Fleet"> [[2]](grok://citation?card_id=ae6320&card_type=citation_card&type=render_inline_citation&citation_id=2)
+            <h3>Also include all the departments</h3>
+            <ul>
+                <li>Departments (without description)</li>
+                <li>Information Technology</li>
+                <li>Human Resources</li>
+                <li>Finance</li>
+                <li>Commercial</li>
+                <li>Aeropolitical & Corp. Affairs</li>
+                <li>Cabin Services</li>
+                <li>Capital Projects Corporate</li>
+                <li>Insurance</li>
+                <li>Corporate Planning</li>
+                <li>Corporate Communications</li>
+                <li>Corporate Services</li>
+                <li>Customer Contact Centre</li>
+                <li>Flight Operation</li>
+                <li>Qatar Airways Cargo</li>
+                <li>Crisis Management & Business Continuity</li>
+                <li>Ground Services</li>
+                <li>Group Risk, Safety & Security</li>
+                <li>Group Tender Committee</li>
+                <li>Group Procurement</li>
+                <li>Internal Audit</li>
+                <li>Group Legal</li>
+                <li>Marketing and Sponsorships</li>
+                <li>Group Health & Medical Services</li>
+                <li>Nationalisation</li>
+                <li>Product Development & Design Qatar Airways</li>
+                <li>Catering Services</li>
+                <li>Shafallah Center Technical</li>
+            </ul>
+            <h3>Subsidiaries:</h3>
+            <ul>
+                <li>Al Maha Services</li>
+                <li>Discover Qatar</li>
+                <li>Internal Media Services</li>
+                <li>MATAR</li>
+                <li>ORYX International School</li>
+                <li>Qatar Aircraft Catering Company</li>
+                <li>Qatar Duty Free</li>
+                <li>Qatar Aviation Services</li>
+                <li>Qatar Executive</li>
+                <li>Qatar Airways Holidays</li>
+            </ul>
+        </div>
+
+        <button id="btn-ghms" onclick="toggleSection('ghms')">About GHMS – Your new department overview</button>
+        <div id="ghms" class="section">
+            <h3>Our Purpose</h3>
+            <p>Qatar Airways Group Health and Medical Services (GHMS) is dedicated to providing comprehensive healthcare services to ensure the wellbeing of all Qatar Airways employees and their families.</p>
+            <p>Add refer to Qatar Airways Hub to learn more about clinical hours.</p>
+            <h3>What We Do:</h3>
+            <ul>
+                <li>Pre-employment medical assessment</li>
+                <li>OCAA and Oman CAA medical examinations and certification</li>
+                <li>Medical Clearance Unit for Qatar Airways passengers</li>
+                <li>Employee wellness programs</li>
+                <li>Health education and promotion</li>
+                <li>Medical fitness assessments</li>
+                <li>Vaccination campaigns</li>
+                <li>Basic driver assessment and employment extension clearance</li>
+                <li>Oversee the communicable diseases of Qatar Airways employees</li>
+                <li>General Practitioner Consultation</li>
+                <li>(Kindly add more which relates to the services offered)</li>
+            </ul>
+            <img src="https://harmony.solutions/wp-content/uploads/2021/07/diverse-medical-team--scaled.jpg" alt="Medical Healthcare Team Professionals"> [[3]](grok://citation?card_id=a50fda&card_type=citation_card&type=render_inline_citation&citation_id=3)
+        </div>
+
+        <button id="btn-mission" onclick="toggleSection('mission')">Mission, Vision, and Values – Our guiding principles</button>
+        <div id="mission" class="section">
+            <h3>GHMS Vision:</h3>
+            <p>To lead the world as ambassadors and pioneers of optimal health, safety and well-being for our employees, families and passengers.</p>
+            <h3>GHMS Mission:</h3>
+            <p>Provide a network of accessible, high quality innovative salutogenic healthcare to empower individuals and the organisation to measurably improve health and well-being for all levels.</p>
+            <h3>Strategic Objectives:</h3>
+            <ul>
+                <li>GHMS as a trusted support partner</li>
+                <li>QRG Medical Risk Management: Ground Staff, Aircrew, & Passenger</li>
+                <li>24/7 accessible</li>
+                <li>GHMS Process transformation</li>
+                <li>Accreditation with international quality standards</li>
+                <li>Employee Health and Well Being</li>
+                <li>Operational / Finance</li>
+            </ul>
+            <h3>Objective descriptors</h3>
+            <ul>
+                <li>Build a trusted and accessible support system for GHMS customers by enhancing our tele-capabilities without compromising on confidentiality</li>
+                <li>Enhance passenger care and minimize flight diversions by implementing proactive medical screening, automation and staff readiness</li>
+                <li>Ensure seamless, 24/7 access to comprehensive health and medical services for all employees through mobile solutions, hospital partnerships and proactive care initiatives</li>
+                <li>Modernize and transform GHMS capabilities to deliver exceptional customer satisfaction, operational efficiency and a future ready workforce</li>
+                <li>Successfully lay the foundation for GHMS's accreditation and local market presence</li>
+                <li>To promote a healthy work environment through preventative care, education and support for employees physical, mental & social well-being</li>
+            </ul>
+            <h3>Day to Day Operational and Finance measures that will increase due to the Strategic initiatives' implementation</h3>
+            <h3>GHMS Values:</h3>
+            <ul>
+                <li>Confidentiality</li>
+                <li>Integrity</li>
+                <li>Respect</li>
+                <li>Compassion</li>
+                <li>Consistency</li>
+                <li>Accountability</li>
+                <li>Collaborative working</li>
+            </ul>
+        </div>
+
+        <button id="btn-management" onclick="toggleSection('management')">GHMS Management Team – Meet your leadership team</button>
+        <div id="management" class="section">
+            <h3>SVP</h3>
+            <ul>
+                <li>Matthew Keith McGilvray - SVP Health & Medical Services</li>
+            </ul>
+            <h3>VP</h3>
+            <ul>
+                <li>Dr Spateeka Prakash Kalkunte - VP Medical Operations</li>
+                <li>Dr. John Christopher Chalkley - VP Aeromedical Services</li>
+            </ul>
+            <h3>Leads</h3>
+            <ul>
+                <li>Mr. Hamdi Aladham - Clinical Governance</li>
+                <li>Dr. Hina Iftikhar - Primary Care</li>
+                <li>Dr. Yusra Mushtaq - Mental Health</li>
+                <li>Dr. Christobelle Kassner - Lifestyle Medicine</li>
+                <li>Ms. Gayle Elizabeth Nelson - Nursing Department</li>
+                <li>Dr. Sara Abdallatief Ibnouf - Clinical Radiology</li>
+                <li>Dr. Juby Sara Koshy - Clinical Laboratory</li>
+                <li>Ms. Alshaimaa Hend - Pharmacy and Supply Chain</li>
+                <li>Dr. Ilham Siddig - Global Health</li>
+                <li>Dr. Kevin Bailey - Occupational Health</li>
+                <li>Mr. Abdulwahab Razzaq - Medical Operations and Administration</li>
+                <li>Mr. Dhiren Sharma - Project Management Office</li>
+            </ul>
+        </div>
+
+        <button id="btn-services" onclick="toggleSection('services')">GHMS Services – Services we provide</button>
+        <div id="services" class="section">
+            <p>Add these services with burgundy minimalist graphics</p>
+            <ul>
+                <li>Clinical Governance</li>
+                <li>Aeromedical</li>
+                <li>Primary Health Care</li>
+                <li>Lifestyle Medicine</li>
+                <li>Clinical Laboratory</li>
+                <li>Clinical Radiology</li>
+                <li>Nursing Department</li>
+                <li>Pharmacy</li>
+                <li>Occupational Health</li>
+                <li>Medical Operations</li>
+                <li>Project Management Office</li>
+                <li>Global Health</li>
+            </ul>
+        </div>
+
+        <button id="btn-building" onclick="toggleSection('building')">Building Information – Navigate your workplace</button>
+        <div id="building" class="section">
+            <p>Add the following information in facilities and amenities and add visual graphics</p>
+            <h3>Old Technical Building</h3>
+            <ul>
+                <li>Male prayer area available OTB GF, outside of the door next to the stairs</li>
+                <li>Female prayer room available in OTB first floor</li>
+                <li>QACC Cafe available at OTB main entrance</li>
+                <li>Pantries available OTB first floor and GF, equipped with water cooler, microwave and fridge.</li>
+                <li>Matar Al-Qadeem Metro station (red line) is 8-min walking distance.</li>
+                <li>Uber and Karwa available.</li>
+            </ul>
+            <h3>QRMC</h3>
+            <ul>
+                <li>Masjed available for males and females, near the main QRMC outside entrance.</li>
+                <li>Cafeteria available facing main QRMC door</li>
+                <li>Pantry available QRMC first floor, equipped with water cooler, microwave and fridge.</li>
+                <li>Metro link reaches next to the cafeteria. It will drop to Ras Abu Abboud (end of yellow line)</li>
+                <li>Karwa application available</li>
+            </ul>
+            <h3>Parking:</h3>
+            <p>Dedicated staff parking available.</p>
+            <h3>Access Cards:</h3>
+            <p>Your Qatar Airways ID card provides entry to authorized areas. Report lost cards immediately to QR security.</p>
+        </div>
+
+        <button id="btn-safety" onclick="toggleSection('safety')">Safety Information – Essential safety procedures and emergency contacts</button>
+        <div id="safety" class="section">
+            <p>Follow some simple instructions during fire:</p>
+            <ul>
+                <li>Raise the alarm by shouting "FIRE, FIRE, FIRE"</li>
+                <li>Activate the nearest manual fire alarm call point.</li>
+                <li>Evacuate using the nearest safe available escape route and exit.</li>
+                <li>Go directly to the assembly point.</li>
+                <li>Report any emergency information to a fire warden.</li>
+            </ul>
+            <p>If you hear the alarm:</p>
+            <ul>
+                <li>Evacuate using the nearest safe available escape route and exit.</li>
+                <li>Go directly to the assembly point.</li>
+                <li>Report any emergency information to a fire warden.</li>
+            </ul>
+            <p>Do not stop to collect personal belongings. Do not re-enter the building without specific instructions from a fire warden.</p>
+            <h3>Fire Wardens & First Aiders</h3>
+            <p>Each floor has designated fire wardens. They wear orange vests during emergencies and will guide evacuation procedures. Fire Wardens and First Aiders posters are available in the building for more information. Assembly points in OTB and QRMC are both located in the car park with assembly point signage</p>
+            <img src="https://reliablefire.com/wp-content/uploads/2022/03/emergency-evacuation-drill-training-1544164517-1360246.jpeg" alt="Fire Safety Evacuation Procedure Diagram"> [[5]](grok://citation?card_id=83e3bd&card_type=citation_card&type=render_inline_citation&citation_id=5)
+        </div>
+    </div>
+
+    <script>
+        const sections = ['welcome', 'qatar', 'qatarairways', 'ghms', 'mission', 'management', 'services', 'building', 'safety'];
+
+        function toggleSection(id) {
+            const sec = document.getElementById(id);
+            sec.style.display = sec.style.display === 'block' ? 'none' : 'block';
+            if (sec.style.display === 'block') {
+                localStorage.setItem(id, 'completed');
+                document.getElementById('btn-' + id).classList.add('completed');
+            }
+            updateProgress();
+        }
+
+        function updateProgress() {
+            let count = 0;
+            sections.forEach(s => {
+                if (localStorage.getItem(s) === 'completed') {
+                    count++;
+                    document.getElementById('btn-' + s).classList.add('completed');
+                }
+            });
+            document.getElementById('completed').innerText = count;
+        }
+
+        window.onload = updateProgress;
+    </script>
+</body>
+</html>
